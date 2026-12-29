@@ -1,0 +1,24 @@
+# Only Two Closed Surfaces Cap Limit Cycles in Every Compact Analytic Family: the Sphere and the Projective Plane
+
+**Author:** Dave Goel ([ORCID 0009-0008-7568-1943](https://orcid.org/0009-0008-7568-1943))  
+**Version:** `v1` (2026-12-29)  
+**Permanent record:** https://mathpreprints.org/MXFTB.NDLSF  
+**Preprint (Zenodo, v1):** https://doi.org/10.5281/zenodo.25747250  
+**All versions (Zenodo):** https://doi.org/10.5281/zenodo.25747249
+
+## Abstract
+
+We determine the closed connected surfaces on which every compact real analytic family of vector fields has a uniform bound on the number of limit cycles of its members. They are exactly the sphere and the real projective plane. The bound on the sphere is a recent result of others, which we transfer to the projective plane. On every other closed surface we construct one real analytic family, with two parameters on a torus, for which the number of hyperbolic limit cycles of a member is unbounded. On the Klein bottle, for every $n\ge1$ some member without equilibria has exactly $n+1$ periodic orbits, all hyperbolic, and exactly $n-1$ of them separate the surface. On orientable closed surfaces this cannot happen: the limit cycles that separate the surface are uniformly bounded in number in every compact real analytic family, even when they are counted with multiplicity. For smooth one-parameter families on the torus we prove, for each prescribed growth sequence, that every family in a residual subset of a nonempty open set has members with at least the prescribed numbers of attracting and of repelling cycles, at arbitrarily large return periods. We also give superpolynomial lower bounds in the plane and on the cylinder, which extend results of Gerko and Lu. For every sign-changing trigonometric polynomial $g$ and every sufficiently large $d$, depending on $g$, there are trigonometric Abel equations of degree at most $d$, with either one of the two coefficients equal to $g$, that have more than $d^{c\sqrt{\log\log d}}$ hyperbolic periodic solutions, where $c>0$ is an absolute constant. The same growth holds for nested limit cycles of planar polynomial systems with constant angular speed, and for nondegenerate critical orbits of the period function of a polynomial global center.
+
+## Contents
+
+- `paper/limit_cycles_closed_surfaces_v1.pdf`: the paper (v1, 16 pages).
+- `paper/limit_cycles_closed_surfaces_v1.tex`: its LaTeX source.
+- `SHA256SUMS`: checksums of the files.
+
+## License
+
+- The paper (`paper/`): Copyright (C) Dave Goel 2026–now. All rights reserved.
+
+<!-- TIMESTAMP_PROOFS_START -->
+<!-- TIMESTAMP_PROOFS_END -->
