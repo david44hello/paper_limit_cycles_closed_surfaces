@@ -1,0 +1,21 @@
+name = "limit_cycles_closed_surfaces"
+version = "1.0.0"
+defaultTargets = ["SurfaceCycles", "Periodic", "RegistrySolution"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.37.1"
+
+[[lean_lib]]
+name = "SurfaceCycles"
+leanOptions = { pp.unicode.fun = true, autoImplicit = false, relaxedAutoImplicit = false }
+
+[[lean_lib]]
+name = "Periodic"
+
+[[lean_lib]]
+name = "RegistryChallenge"
+
+[[lean_lib]]
+name = "RegistrySolution"

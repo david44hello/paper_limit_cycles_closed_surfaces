@@ -1,0 +1,63 @@
+Only Two Closed Surfaces Cap Limit Cycles in Every Compact Analytic Family: the Sphere and the Projective Plane
+
+Copyright (C) Dave Goel 2026--now.
+All rights reserved for the original Lean formalization and documentation.
+
+The modified excerpts below retain the copyright notices of the PaperLib
+contributors and the Tau Ceti contributors, respectively. They remain under
+the Apache License 2.0. The license texts are supplied in lean/licenses/.
+The extracts retain dependencies for the proof of analytic flow on a compact
+trajectory. Module paths and imports were adjusted, unneeded declarations
+were omitted and the zero scalar action in the analytic flow argument was
+made explicit for Lean 4.37.1. The original module introductions
+describe the complete upstream files. Some declarations listed in those
+introductions are absent from the excerpts. The links below give the full
+source of each module.
+
+lean/Periodic/AnalyticSupport/PaperLib/Analysis/ODE/AnalyticFlow.lean
+https://github.com/google-deepmind/formal-papers/tree/da9b15ab8c9721efc19d9b9763e6ece65ddc7db7/PaperLib/Analysis/ODE/AnalyticFlow.lean
+
+lean/Periodic/AnalyticSupport/PaperLib/Analysis/ODE/AnalyticSystem.lean
+https://github.com/google-deepmind/formal-papers/tree/da9b15ab8c9721efc19d9b9763e6ece65ddc7db7/PaperLib/Analysis/ODE/AnalyticSystem.lean
+
+lean/Periodic/AnalyticSupport/TauCeti/Algebra/MvPolynomial/Funext.lean
+https://github.com/TauCetiProject/TauCeti/tree/8da081f38942c3b2b4930ac863f772106d6ef9d8/TauCeti/Algebra/MvPolynomial/Funext.lean
+
+lean/Periodic/AnalyticSupport/TauCeti/Analysis/Analytic/Complexification/Basic.lean
+https://github.com/TauCetiProject/TauCeti/tree/8da081f38942c3b2b4930ac863f772106d6ef9d8/TauCeti/Analysis/Analytic/Complexification/Basic.lean
+
+lean/Periodic/AnalyticSupport/TauCeti/Analysis/Analytic/Complexification/Neighborhood.lean
+https://github.com/TauCetiProject/TauCeti/tree/8da081f38942c3b2b4930ac863f772106d6ef9d8/TauCeti/Analysis/Analytic/Complexification/Neighborhood.lean
+
+lean/Periodic/AnalyticSupport/TauCeti/Analysis/Analytic/ConvergenceRadius.lean
+https://github.com/TauCetiProject/TauCeti/tree/8da081f38942c3b2b4930ac863f772106d6ef9d8/TauCeti/Analysis/Analytic/ConvergenceRadius.lean
+
+lean/Periodic/AnalyticSupport/TauCeti/Analysis/Analytic/MultiIndex/Coeff.lean
+https://github.com/TauCetiProject/TauCeti/tree/8da081f38942c3b2b4930ac863f772106d6ef9d8/TauCeti/Analysis/Analytic/MultiIndex/Coeff.lean
+
+lean/Periodic/AnalyticSupport/TauCeti/Analysis/Analytic/Subfield.lean
+https://github.com/TauCetiProject/TauCeti/tree/8da081f38942c3b2b4930ac863f772106d6ef9d8/TauCeti/Analysis/Analytic/Subfield.lean
+
+lean/Periodic/AnalyticSupport/TauCeti/Analysis/Calculus/ContinuousLinearMapInverse.lean
+https://github.com/TauCetiProject/TauCeti/tree/8da081f38942c3b2b4930ac863f772106d6ef9d8/TauCeti/Analysis/Calculus/ContinuousLinearMapInverse.lean
+
+lean/Periodic/AnalyticSupport/TauCeti/Analysis/Calculus/ContinuousMap/Basic.lean
+https://github.com/TauCetiProject/TauCeti/tree/8da081f38942c3b2b4930ac863f772106d6ef9d8/TauCeti/Analysis/Calculus/ContinuousMap/Basic.lean
+
+lean/Periodic/AnalyticSupport/TauCeti/Analysis/Calculus/ContinuousMap/Local.lean
+https://github.com/TauCetiProject/TauCeti/tree/8da081f38942c3b2b4930ac863f772106d6ef9d8/TauCeti/Analysis/Calculus/ContinuousMap/Local.lean
+
+lean/Periodic/AnalyticSupport/TauCeti/Analysis/Calculus/ImplicitFunction/Basic.lean
+https://github.com/TauCetiProject/TauCeti/tree/8da081f38942c3b2b4930ac863f772106d6ef9d8/TauCeti/Analysis/Calculus/ImplicitFunction/Basic.lean
+
+lean/Periodic/AnalyticSupport/TauCeti/Analysis/Calculus/InverseFunctionTheorem.lean
+https://github.com/TauCetiProject/TauCeti/tree/8da081f38942c3b2b4930ac863f772106d6ef9d8/TauCeti/Analysis/Calculus/InverseFunctionTheorem.lean
+
+lean/Periodic/AnalyticSupport/TauCeti/Analysis/Complex/CauchyIntegralPolydisc.lean
+https://github.com/TauCetiProject/TauCeti/tree/8da081f38942c3b2b4930ac863f772106d6ef9d8/TauCeti/Analysis/Complex/CauchyIntegralPolydisc.lean
+
+lean/Periodic/AnalyticSupport/TauCeti/Analysis/Complex/PiBall.lean
+https://github.com/TauCetiProject/TauCeti/tree/8da081f38942c3b2b4930ac863f772106d6ef9d8/TauCeti/Analysis/Complex/PiBall.lean
+
+lean/Periodic/AnalyticSupport/TauCeti/MeasureTheory/Integral/Torus/ContinuousMap.lean
+https://github.com/TauCetiProject/TauCeti/tree/8da081f38942c3b2b4930ac863f772106d6ef9d8/TauCeti/MeasureTheory/Integral/Torus/ContinuousMap.lean

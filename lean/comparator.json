@@ -1,0 +1,33 @@
+{
+  "challenge_module": "RegistryChallenge",
+  "solution_module": "RegistrySolution",
+  "definition_names": [],
+  "theorem_names": [
+    "SurfaceCycles.theorem_sec2_rp2_uniform_finiteness",
+    "SurfaceCycles.theorem_sec2_klein_bottle_exact_count",
+    "SurfaceCycles.theorem_sec2_uniform_finiteness_dichotomy",
+    "SurfaceCycles.theorem_sec3_separating_multiplicity_bound",
+    "SurfaceCycles.corollary_sec3_one_sided_order_one",
+    "SurfaceCycles.corollary_sec3_sphere_rp2_multiplicity_bound",
+    "SurfaceCycles.theorem_sec4_torus_generic_growth",
+    "SurfaceCycles.corollary_sec4_no_residual_uniform_bound",
+    "Periodic.prescribed_coefficient",
+    "Periodic.weak_sign",
+    "Periodic.zero_sign",
+    "Periodic.rigid_cycles",
+    "Periodic.fourier_description",
+    "Periodic.nested_growth",
+    "Periodic.uniform_scalar",
+    "Periodic.critical_periods",
+    "Periodic.critical_growth",
+    "Periodic.polygon_comparison",
+    "Periodic.uniform_polygon",
+    "Periodic.mixed_pieces"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}
